@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'spaceGrotesk';
+    src: url(../font/SpaceGrotesk-Regular.ttf);
+}
+body{
+    font-family: 'spaceGrotesk';
+}
+.bg-services, .per{
+    background-color: #B9FF66;
+}
+
+.social{
+    background-color: #191A23;
+}
+
+.per, .social{
+    min-height: 260px;
+    border-radius: 1.5rem;
+}
+
+.seo-card {
+    border-radius: 1.5rem;
+    background-color: #f4f4f4;
+    min-height: 260px;
+}
+
+.title-highlight {
+    display: inline-block;
+    background-color: #c6f24e;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.title-highlight2{
+     display: inline-block;
+    background-color: #f4f4f4;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.card{
+    box-shadow:  0px 8px 2px 0px black;
+}
+
+.card-arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-arrow2 {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-arrow2 img{
+    width: 14px;
+    height: 14px;
+}
+
+.card-arrow img {
+    width: 14px;
+    height: 14px;
+}
